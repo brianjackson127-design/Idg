@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Il Dottore Gin — Gin, Differently.</title>
+  <meta name="description" content="Il Dottore Gin—small-batch Italian gin for the curious-minded. Discover our botanicals, cocktails, and stockists.">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- If you prefer local/system fonts, remove the next line -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <script defer src="script.js"></script>
+
+  <!-- Organization + Product structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Il Dottore Gin",
+    "url": "https://example.com",
+    "logo": "assets/logo.png",
+    "sameAs": []
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Il Dottore Gin",
+    "brand": "Il Dottore",
+    "description": "Small-batch Italian gin crafted for the curious-minded.",
+    "image": ["assets/bottle.png"],
+    "gtin": "0000000000000"
+  }
+  </script>
+</head>
+<body>
+  <!-- Age Gate -->
+  <div id="age-gate" class="age-gate" role="dialog" aria-labelledby="age-title" aria-modal="true">
+    <div class="age-card">
+      <h2 id="age-title">Are you of legal drinking age?</h2>
+      <p>This site is only for visitors of legal drinking age in their country.</p>
+      <div class="age-actions">
+        <button id="age-yes" class="btn btn-primary" aria-label="Yes, I am of legal drinking age">Yes</button>
+        <button id="age-no" class="btn btn-ghost" aria-label="No, I am not of legal drinking age">No</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Top Bar -->
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#" class="brand" aria-label="Il Dottore Gin home">
+        <span class="logo-mark">⚕︎</span>
+        <span class="brand-text">Il Dottore&nbsp;Gin</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="#product">Gin</a>
+        <a href="#story">Story</a>
+        <a href="#botanicals">Botanicals</a>
+        <a href="#cocktails">Cocktails</a>
+        <a href="#stockists">Find a Bottle</a>
+      </nav>
+      <a href="#shop" class="btn btn-primary ghost-cta">Shop now</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <h1>Gin, Differently.</h1>
+        <p class="lead">Small‑batch Italian gin crafted by our <em>Alchimisti</em>—balanced, bright, and built for a flawless martini.</p>
+        <div class="cta-row">
+          <a href="#shop" class="btn btn-primary">Shop now</a>
+          <a href="#cocktails" class="btn btn-secondary">Make a cocktail</a>
+        </div>
+        <p class="support">Each bottle supports Sophia’s Mission—helping create inclusive opportunities in media.</p>
+      </div>
+      <div class="hero-art">
+        <img src="assets/bottle.png" alt="Il Dottore Gin bottle — contemporary Italian dry gin" class="bottle-img"/>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product -->
+  <section id="product" class="section">
+    <div class="container grid two">
+      <div>
+        <h2>The Gin</h2>
+        <p>Il Dottore is a contemporary Italian gin: crisp citrus top‑notes, juniper at the core, and a silken finish. Designed to shine in classic cocktails and to intrigue neat.</p>
+        <ul class="specs">
+          <li><strong>Style:</strong> Contemporary Italian Dry</li>
+          <li><strong>ABV:</strong> 40%</li>
+          <li><strong>Size:</strong> 700&nbsp;ml</li>
+          <li><strong>Origin:</strong> Italy</li>
+        </ul>
+        <div class="badges">
+          <span class="badge">Award‑Winning Label</span>
+          <span class="badge">Small Batch</span>
+          <span class="badge">Handcrafted</span>
+        </div>
+        <div class="cta-row">
+          <a id="shop" href="https://your-shop-link.example" class="btn btn-primary">Buy online</a>
+          <a href="#stockists" class="btn btn-secondary">Find stockists</a>
+        </div>
+      </div>
+      <div class="panel">
+        <h3>Tasting Notes</h3>
+        <p><strong>Nose:</strong> Lemon zest, wild juniper, hints of Mediterranean herbs.</p>
+        <p><strong>Palate:</strong> Bright citrus opening, gentle spice, tea‑like florals.</p>
+        <p><strong>Finish:</strong> Long, clean, slightly saline snap—purpose‑built for a stellar martini.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Botanicals -->
+  <section id="botanicals" class="section alt">
+    <div class="container">
+      <h2>Botanicals</h2>
+      <div class="grid cards three">
+        <article class="card">
+          <h3>Juniper</h3>
+          <p>The backbone—evergreen and piney with a clean snap.</p>
+        </article>
+        <article class="card">
+          <h3>Lemon &amp; Bergamot</h3>
+          <p>Italian citrus for lift and radiance.</p>
+        </article>
+        <article class="card">
+          <h3>Green Tea</h3>
+          <p>Silky texture and a quiet floral hum.</p>
+        </article>
+        <article class="card">
+          <h3>Coriander</h3>
+          <p>Spice and structure to frame the citrus.</p>
+        </article>
+        <article class="card">
+          <h3>Angelica</h3>
+          <p>Earthy depth that anchors the blend.</p>
+        </article>
+        <article class="card">
+          <h3>Secret Notes</h3>
+          <p>A few guarded touches from our <em>Alchimisti</em> to keep things interesting.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cocktails -->
+  <section id="cocktails" class="section">
+    <div class="container">
+      <h2>Cocktails</h2>
+
+      <div class="grid two recipe">
+        <div>
+          <h3>Il Dottore Martini</h3>
+          <ul class="recipe-list">
+            <li>2 1/2 oz Il Dottore Gin</li>
+            <li>1/2 oz dry vermouth</li>
+            <li>2 dashes orange bitters (optional)</li>
+          </ul>
+          <p>Stir with ice until icy cold. Strain into a chilled coupe. Garnish with a lemon twist.</p>
+        </div>
+        <div class="panel small">Perfectly dry, citrus‑forward, and clean—our gin was built to make this shine.</div>
+      </div>
+
+      <div class="grid two recipe">
+        <div>
+          <h3>Negroni Semplice</h3>
+          <ul class="recipe-list">
+            <li>1 oz Il Dottore Gin</li>
+            <li>1 oz bitter aperitivo</li>
+            <li>1 oz sweet vermouth</li>
+          </ul>
+          <p>Stir with ice and strain over a fresh cube. Express an orange peel over the top.</p>
+        </div>
+        <div class="panel small">Classic balance—Italian to its core.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stockists / Map placeholder -->
+  <section id="stockists" class="section alt">
+    <div class="container">
+      <h2>Find a Bottle</h2>
+      <p>Add your retailers or embed a store‑locator here.</p>
+      <div class="stockists-grid">
+        <div class="stockist">
+          <h4>Ivory Peacock — NYC</h4>
+          <p>On‑premise partner</p>
+        </div>
+        <div class="stockist">
+          <h4>Your Retailer Name</h4>
+          <p>City, State</p>
+        </div>
+        <div class="stockist">
+          <h4>Your Retailer Name</h4>
+          <p>City, State</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section id="story" class="section">
+    <div class="container grid two">
+      <div>
+        <h2>Our Story</h2>
+        <p>Long ago, a doctor believed the world could be healed by how we gather. In Italy, he and his <em>Alchimisti</em> crafted tonics from the finest botanicals—remedies for the weary and a toast to community. Il Dottore carries that spirit forward: modern Italian craft, made to share.</p>
+        <a href="#contact" class="btn btn-secondary">Press &amp; trade</a>
+      </div>
+      <div class="panel">
+        <h3>Values</h3>
+        <ul class="check">
+          <li>Artisan small‑batch production</li>
+          <li>Transparent sourcing</li>
+          <li>Design‑led, award‑winning packaging</li>
+          <li>Giving back through Sophia’s Mission</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section id="newsletter" class="section alt">
+    <div class="container grid two">
+      <div>
+        <h2>Stay in the loop</h2>
+        <p>Get launch news, cocktail ideas, and events.</p>
+        <form class="form" action="#" method="post">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required>
+          <button class="btn btn-primary" type="submit">Subscribe</button>
+        </form>
+        <small class="form-note">By subscribing, you confirm you are of legal drinking age.</small>
+      </div>
+      <div class="panel">
+        <h3>For trade</h3>
+        <p>Need assets, specs, or samples? <a href="mailto:hello@ildottore.example">Email our team</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand brand-invert">
+          <span class="logo-mark">⚕︎</span>
+          <span class="brand-text">Il Dottore&nbsp;Gin</span>
+        </div>
+        <p class="fineprint">© <span id="year"></span> Il Dottore. All rights reserved.</p>
+        <p class="fineprint">A portion of proceeds supports Sophia’s Mission.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="#story">Story</a>
+        <a href="#product">The Gin</a>
+        <a href="#cocktails">Cocktails</a>
+        <a href="#stockists">Stockists</a>
+        <a href="#newsletter">Newsletter</a>
+      </nav>
+      <div class="compliance">
+        <p class="fineprint">Please drink responsibly. Must be of legal drinking age.</p>
+        <p class="fineprint"><a href="#">Privacy</a> · <a href="#">Terms</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
